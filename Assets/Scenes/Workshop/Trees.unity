@@ -93,8 +93,8 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
-  m_LightingSettings: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 87632b7e0d4be134b90be35abc3aba96, type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: 89feb1029010d854ea96d870aefbc48f, type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -10611,6 +10611,10 @@ PrefabInstance:
     - target: {fileID: 489228273838153493, guid: 51b5ff5fdd8020840808312034f6760d, type: 3}
       propertyPath: m_Name
       value: forestpack_tree_fir_tall
+      objectReference: {fileID: 0}
+    - target: {fileID: 489228273838153493, guid: 51b5ff5fdd8020840808312034f6760d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6654179995405106058, guid: 51b5ff5fdd8020840808312034f6760d, type: 3}
       propertyPath: m_LocalPosition.x
